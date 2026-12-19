@@ -1,0 +1,6 @@
+{
+  "name": "Life line Ai",
+  "description": "A holographic AI companion with voice chat, smart memory, camera vision, daily picks, tasks, ambient audio player, and 78-language support.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
